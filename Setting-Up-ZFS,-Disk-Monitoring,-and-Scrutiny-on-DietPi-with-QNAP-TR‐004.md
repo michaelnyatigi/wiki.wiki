@@ -1,6 +1,6 @@
 **Prerequisites:**
 
-* A DietPi installation on your mini PC.
+* A DietPi installation on your mini PC or anything debian if you want to follow the guide closely.
 * QNAP TR-004 connected to your homelab, configured with the desired RAID level.
 * Network connectivity between your DietPi server and the TR-004.
 * Root access on your DietPi system.
