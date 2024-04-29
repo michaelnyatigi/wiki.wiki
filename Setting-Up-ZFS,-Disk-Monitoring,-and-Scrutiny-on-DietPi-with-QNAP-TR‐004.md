@@ -1,5 +1,3 @@
-**Title: Setting Up ZFS, Disk Monitoring, and Scrutiny on DietPi with QNAP TR-004**
-
 **Prerequisites:**
 
 * A DietPi installation on your mini PC.
