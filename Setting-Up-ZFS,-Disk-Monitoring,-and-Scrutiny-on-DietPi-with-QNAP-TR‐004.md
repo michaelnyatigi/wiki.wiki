@@ -1,7 +1,7 @@
 **Prerequisites:**
 
 * A DietPi installation on your mini PC or anything debian if you want to follow the guide closely.
-* QNAP TR-004 connected to your homelab, configured with the desired RAID level.
+* Connect your QNAP TR-004 to your homelab and ensure the dip switches are set to individual mode. For optimal ZFS performance and redundancy, it's best to start with 4 disks.
 * Network connectivity between your DietPi server and the TR-004.
 * Root access on your DietPi system.
 
@@ -14,7 +14,6 @@
    echo 'Installing base packages and applications'
    echo ''
    sudo apt -t $(lsb_release -cs)-backports install -y cockpit cockpit-storaged cockpit-pcp cockpit-zfs-manager cockpit-packagekit
-   sudo apt install -y rsync rclone git
    ```
 
 2. **Install ZFS:**
@@ -41,7 +40,7 @@
    * Access Cockpit (http://<your_dietpi_ip>:9090) and log in.
    * Go to the "Storage" section.
    * Locate the "ZFS" tab.
-   * Select your TR-004 disks, choose your RAID configuration, and give your pool a name.
+   * Consider using RAIDZ1 for its balance of data protection and storage capacity. Choose your desired RAID configuration (understanding the trade-offs), and give your pool a name.
 
 5. **Install Docker**
 
@@ -125,4 +124,9 @@
       sudo docker compose restart scrutiny
       ```
 
-**Let me know if you'd like to refine this guide further!** 
+**Working Examples**
+
+![image](https://github.com/michaelnyatigi/wiki/assets/28693421/2eec3d86-5edf-4061-8e81-5c262992fe9d)
+
+![image](https://github.com/michaelnyatigi/wiki/assets/28693421/42fa672b-140b-4d3a-ab22-0308649afe49)
+
