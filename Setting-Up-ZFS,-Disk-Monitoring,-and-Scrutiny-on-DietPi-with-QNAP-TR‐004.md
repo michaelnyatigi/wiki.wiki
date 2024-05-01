@@ -130,3 +130,4 @@
 
 ![image](https://github.com/michaelnyatigi/wiki/assets/28693421/42fa672b-140b-4d3a-ab22-0308649afe49)
 
+![image](https://github.com/michaelnyatigi/wiki/assets/28693421/70bc714d-8b0f-4ac6-8e1e-e640aa011709)
