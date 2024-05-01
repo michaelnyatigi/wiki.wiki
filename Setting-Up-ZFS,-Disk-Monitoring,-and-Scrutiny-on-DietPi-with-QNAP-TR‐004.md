@@ -89,6 +89,7 @@
      ```bash
      cd /docker
      sudo docker compose up -d
+     # Access Scrutiny (http://<your_dietpi_ip>:8085) 
      ```
 
 8. **Configure Scrutiny**
